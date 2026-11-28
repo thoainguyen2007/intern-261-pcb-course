@@ -1,0 +1,740 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4e2b663b-3126-4370-86e2-087f8a6c469c")
+	(paper "A4")
+	(title_block
+		(title "PCB")
+	)
+	(lib_symbols)
+	(sheet
+		(at 12.7 91.44)
+		(size 85.09 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0dfb2177-a888-435f-8214-882a2a18311f")
+		(property "Sheetname" "IMU"
+			(at 37.338 102.616 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "IMU.kicad_sch"
+			(at 12.7 113.6146 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 176.53 40.64)
+		(size 107.95 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0f889bb4-268f-45bf-a461-8b5228c932f9")
+		(property "Sheetname" "SENSOR_LINE"
+			(at 187.452 61.468 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 176.53 80.5946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 12.7 12.7)
+		(size 125.73 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1ca2baad-9125-4b59-a3b0-f51359ea1e3e")
+		(property "Sheetname" "Nguon"
+			(at 42.926 25.146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "nguon.kicad_sch"
+			(at 12.7 29.7946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 134.62 172.72)
+		(size 41.91 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2321f543-6943-4cd8-b906-1798673fb0b1")
+		(property "Sheetname" "button"
+			(at 144.018 186.436 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "button.kicad_sch"
+			(at 134.62 196.1646 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 12.7 172.72)
+		(size 60.96 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "34c8f735-a68b-4bb0-a4a4-07d5a856e3fa")
+		(property "Sheetname" "LCD"
+			(at 36.068 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LCD.kicad_sch"
+			(at 12.7 216.4846 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 12.7 66.04)
+		(size 85.09 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6446d22c-f607-400e-b5fa-53eacb6a977f")
+		(property "Sheetname" "ethernet"
+			(at 41.91 88.646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ethernet.kicad_sch"
+			(at 12.7 108.5346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 12.7 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 12.7 147.32)
+		(size 85.09 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3")
+		(property "Sheetname" "CAN"
+			(at 30.734 162.306 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "can.kicad_sch"
+			(at 12.7 173.3046 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 12.7 40.64)
+		(size 85.09 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "906b5b50-5b9e-4f14-a163-48c2583da938")
+		(property "Sheetname" "HC05"
+			(at 36.068 61.214 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "hc05.kicad_sch"
+			(at 12.7 78.0546 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 12.7 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 12.7 115.57)
+		(size 85.09 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "970cdcfb-f01d-45b0-ab04-70a7bfa80bfc")
+		(property "Sheetname" "ADC"
+			(at 31.242 136.144 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "adc.kicad_sch"
+			(at 12.7 155.5246 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 73.66 172.72)
+		(size 60.96 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9cbbe4ec-ef06-446d-9db6-3dc09332ad06")
+		(property "Sheetname" "LED"
+			(at 98.806 186.182 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LED.kicad_sch"
+			(at 73.66 215.2146 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 138.43 12.7)
+		(size 146.05 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a6771282-78e3-46b8-9d27-12c0078dc10d")
+		(property "Sheetname" "ONBOARD_STLINK"
+			(at 168.402 35.052 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ONBOARD_STLINK.kicad_sch"
+			(at 138.43 192.3546 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 176.53 80.01)
+		(size 59.69 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a962919b-97db-4f6e-8ec9-c0611bf5886b")
+		(property "Sheetname" "HC-SR04"
+			(at 188.976 98.044 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "hcsr04.kicad_sch"
+			(at 176.53 125.0446 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 176.53 125.73)
+		(size 107.95 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c61eb393-6e02-4eb5-8c57-a96c2a9202be")
+		(property "Sheetname" "driver"
+			(at 194.056 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "driver_1.kicad_sch"
+			(at 176.53 165.6846 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 236.22 80.01)
+		(size 48.26 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c6d31bf2-6f40-4953-9a85-5c58439d1b58")
+		(property "Sheetname" "encoder"
+			(at 250.19 95.758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "encoder_1.kicad_sch"
+			(at 236.22 111.0746 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 236.22 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c"
+					(page "17")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 97.79 40.64)
+		(size 78.74 132.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d2401035-b047-42c8-96dd-7fb1d9503808")
+		(property "Sheetname" "stm32f4"
+			(at 115.062 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "boot0.kicad_sch"
+			(at 97.79 51.3846 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
