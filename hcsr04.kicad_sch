@@ -2080,6 +2080,12 @@
 		(uuid "b8116e04-f0c2-4693-b515-d3d586e70600")
 	)
 	(junction
+		(at 45.72 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "baaa6f92-fce4-40ee-8472-e97f10c7d531")
+	)
+	(junction
 		(at 161.29 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2438,6 +2444,16 @@
 			(type default)
 		)
 		(uuid "643f380f-c369-4c03-ac6b-86fe2cc5ee4d")
+	)
+	(wire
+		(pts
+			(xy 39.37 128.27) (xy 45.72 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "657b34fd-c37b-4d8e-8d9a-76f02565df4f")
 	)
 	(wire
 		(pts
@@ -2952,6 +2968,84 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 39.37 120.65 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "001b3a60-f6a2-4910-ac96-e62a2a1de8ca")
+		(property "Reference" "#PWR0174"
+			(at 39.37 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 39.37 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 39.37 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 39.37 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "77e112a6-5d37-48db-b9a7-8dbb0c3fef35")
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/a962919b-97db-4f6e-8ec9-c0611bf5886b"
+					(reference "#PWR0174")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -5424,6 +5518,110 @@
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/a962919b-97db-4f6e-8ec9-c0611bf5886b"
 					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 39.37 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7b6e7486-e551-48ad-8e22-71973f6a79a5")
+		(property "Reference" "C102"
+			(at 35.56 125.7301 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100nF"
+			(at 35.56 123.1901 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 40.3352 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 39.37 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 39.37 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 39.37 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9ff9e752-4fbd-4738-bcf3-34b5123bc308")
+		)
+		(pin "1"
+			(uuid "ecf108c7-1b52-4427-b71c-e25dd8175189")
+		)
+		(instances
+			(project "Robot_PCB_V2"
+				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/a962919b-97db-4f6e-8ec9-c0611bf5886b"
+					(reference "C102")
 					(unit 1)
 				)
 			)

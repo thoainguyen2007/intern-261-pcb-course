@@ -3690,6 +3690,10 @@
 		(uuid "f9323449-72a0-4b0a-a0da-9dbcdeba87e7")
 	)
 	(no_connect
+		(at 74.93 106.68)
+		(uuid "08bd8837-6c83-4c0b-800b-4f4d5a01ff2b")
+	)
+	(no_connect
 		(at 74.93 129.54)
 		(uuid "115d142e-93d5-47a0-9680-d96381fd176c")
 	)
@@ -3710,8 +3714,16 @@
 		(uuid "55724504-a785-4d5a-a80d-bd60fa1f0e9d")
 	)
 	(no_connect
+		(at 74.93 109.22)
+		(uuid "57a34b06-17dc-4001-8238-c00aeb06cd06")
+	)
+	(no_connect
 		(at 74.93 127)
 		(uuid "6855f7b9-7df0-4615-a3e9-1a01508a2e50")
+	)
+	(no_connect
+		(at 74.93 111.76)
+		(uuid "d4ff0dc4-a881-4aec-8429-e9dd4c38b48a")
 	)
 	(wire
 		(pts
@@ -4795,30 +4807,6 @@
 			)
 		)
 	)
-	(global_label "PMODE0"
-		(shape input)
-		(at 74.93 106.68 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d34978c3-a6f7-44db-9c76-7b6439e77290")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 64.2644 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "SPI1_SCK"
 		(shape input)
 		(at 74.93 91.44 180)
@@ -4891,30 +4879,6 @@
 			)
 		)
 	)
-	(global_label "PMODE2"
-		(shape input)
-		(at 74.93 111.76 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e780d335-519f-4027-94ee-f92563008167")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 64.2644 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "ACTLED"
 		(shape input)
 		(at 105.41 127 0)
@@ -4936,30 +4900,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "PMODE1"
-		(shape input)
-		(at 74.93 109.22 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "fe59bc1d-dcf2-41af-9684-34370589aef1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 64.2644 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)

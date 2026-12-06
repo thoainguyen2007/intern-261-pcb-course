@@ -3361,6 +3361,110 @@
 		(color 0 0 0 0)
 		(uuid "fce9f8fd-4d10-4e92-95a3-7640b84ee793")
 	)
+	(no_connect
+		(at 109.22 116.84)
+		(uuid "0ac2e0e0-4339-491e-b1de-04ee4182b6b1")
+	)
+	(no_connect
+		(at 109.22 124.46)
+		(uuid "0c4fd686-dba7-44b2-836a-ea2540835406")
+	)
+	(no_connect
+		(at 109.22 154.94)
+		(uuid "1f05363c-dadb-4cd5-b696-8b267bca3440")
+	)
+	(no_connect
+		(at 109.22 147.32)
+		(uuid "31d48d7e-f3fb-4f5c-82fc-d787b54bbc48")
+	)
+	(no_connect
+		(at 160.02 152.4)
+		(uuid "357cd6a1-f082-4b99-a64d-e887d60e214f")
+	)
+	(no_connect
+		(at 109.22 160.02)
+		(uuid "373b5342-42f3-407a-83c3-aa238f846218")
+	)
+	(no_connect
+		(at 109.22 121.92)
+		(uuid "5163aeab-39e2-4f8c-85b7-c030640f5015")
+	)
+	(no_connect
+		(at 109.22 86.36)
+		(uuid "5a562899-6341-4f48-a272-8cfe96f7f037")
+	)
+	(no_connect
+		(at 160.02 142.24)
+		(uuid "66adebfb-3a2b-4405-b210-66a8a39c4a86")
+	)
+	(no_connect
+		(at 160.02 93.98)
+		(uuid "8054c1b9-abd5-45f2-b89a-494ad738ad96")
+	)
+	(no_connect
+		(at 109.22 152.4)
+		(uuid "87ac28a4-0f30-4ba5-8960-3438b155530f")
+	)
+	(no_connect
+		(at 109.22 162.56)
+		(uuid "91d42bde-7a70-49de-95f7-c441020c2bb3")
+	)
+	(no_connect
+		(at 109.22 106.68)
+		(uuid "93eea29d-4da1-4076-a66e-917b0ddf8763")
+	)
+	(no_connect
+		(at 109.22 142.24)
+		(uuid "a780bd47-071f-49f7-8872-f2cba6b5d1b7")
+	)
+	(no_connect
+		(at 109.22 104.14)
+		(uuid "a915fc33-091d-4d9f-931d-78f1e71cf606")
+	)
+	(no_connect
+		(at 109.22 144.78)
+		(uuid "ad4b5eb8-86db-473b-92cf-63b19b0cf169")
+	)
+	(no_connect
+		(at 109.22 109.22)
+		(uuid "bb94cedd-1129-4e40-8041-1db43cf8ad44")
+	)
+	(no_connect
+		(at 109.22 111.76)
+		(uuid "c231b195-223f-4906-b27e-68d71a6d9aa2")
+	)
+	(no_connect
+		(at 160.02 111.76)
+		(uuid "c3192fa7-2deb-4951-8426-10adde50f7ca")
+	)
+	(no_connect
+		(at 160.02 185.42)
+		(uuid "d7a2dc48-a636-463f-b8d7-326ccde00bbe")
+	)
+	(no_connect
+		(at 160.02 180.34)
+		(uuid "de38795e-263c-4300-b6ff-d3533e8e6440")
+	)
+	(no_connect
+		(at 160.02 182.88)
+		(uuid "e286f939-b9a1-488e-a2f0-1629f035b10b")
+	)
+	(no_connect
+		(at 109.22 119.38)
+		(uuid "ef61dc1f-7479-4722-9c5a-8dcc5b702d60")
+	)
+	(no_connect
+		(at 109.22 114.3)
+		(uuid "f3b14a89-ab43-4916-b7ae-c0bdde9905cb")
+	)
+	(no_connect
+		(at 109.22 157.48)
+		(uuid "f736e574-2342-4d33-8aaf-729b60264baf")
+	)
+	(no_connect
+		(at 160.02 187.96)
+		(uuid "fa6e396c-9ebc-40b7-aabf-690df9e29a49")
+	)
 	(wire
 		(pts
 			(xy 195.58 33.02) (xy 208.28 33.02)

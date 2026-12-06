@@ -550,7 +550,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 2.0,
+        "track_width": 1.5,
         "tuning_profile": "",
         "via_diameter": 1.0,
         "via_drill": 0.5
@@ -572,7 +572,34 @@
     },
     "net_colors": {
       "+5V": "rgb(255, 5, 40)",
-      "ADC24_CS": "rgb(0, 0, 0)",
+      "ADC24_CS": "rgb(0, 132, 0)",
+      "ADC24_DRDY": "rgb(0, 132, 0)",
+      "CAN_CS": "rgb(255, 229, 191)",
+      "CAN_INT": "rgb(255, 229, 191)",
+      "EN1_A": "rgb(255, 0, 0)",
+      "EN1_B": "rgb(255, 0, 0)",
+      "EN2_A": "rgb(255, 0, 0)",
+      "EN2_B": "rgb(255, 0, 0)",
+      "EN3_A": "rgb(255, 0, 0)",
+      "EN3_B": "rgb(255, 0, 0)",
+      "EN4_A": "rgb(255, 0, 0)",
+      "EN4_B": "rgb(255, 0, 0)",
+      "LCD_CS": "rgb(255, 153, 0)",
+      "LCD_DC": "rgb(255, 153, 0)",
+      "LCD_MOSI": "rgb(255, 153, 0)",
+      "LCD_RST": "rgb(255, 153, 0)",
+      "LCD_SCK": "rgb(255, 153, 0)",
+      "M1_IN1": "rgb(255, 255, 255)",
+      "M1_IN2": "rgb(255, 255, 255)",
+      "M2_IN1": "rgb(255, 255, 255)",
+      "M2_IN2": "rgb(255, 255, 255)",
+      "M3_IN1": "rgb(255, 255, 255)",
+      "M3_IN2": "rgb(255, 255, 255)",
+      "M4_IN1": "rgb(255, 255, 255)",
+      "M4_IN2": "rgb(255, 255, 255)",
+      "SPI1_MISO": "rgb(255, 0, 255)",
+      "SPI1_MOSI": "rgb(255, 0, 255)",
+      "SPI1_SCK": "rgb(255, 0, 255)",
       "V_MOTOR": "rgb(255, 0, 255)"
     },
     "netclass_assignments": {},
@@ -820,7 +847,7 @@
         "uuid": "4e2b663b-3126-4370-86e2-087f8a6c469c"
       }
     ],
-    "used_designators": "#PWR1-173,C1-101,D1-8,F1-2,FB1-2,J1-24,JP1,L1-2,Q1-2,R1-103,RV1,SW1-2,TP1-5,U1-19,Y1-4",
+    "used_designators": "#PWR1-174,C1-102,D1-8,F1-2,FB1-2,J1-24,JP1,L1-2,Q1-2,R1-103,RV1,SW1-2,TP1-5,U1-19,Y1-4",
     "variants": []
   },
   "sheets": [

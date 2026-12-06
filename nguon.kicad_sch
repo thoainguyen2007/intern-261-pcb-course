@@ -2238,7 +2238,7 @@
 		)
 	)
 	(junction
-		(at 190.5 38.1)
+		(at 142.24 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "09678775-5647-4c7e-a58f-d911cc381d33")
@@ -2274,13 +2274,13 @@
 		(uuid "33d69005-9da1-4351-9ff6-b9500986f54b")
 	)
 	(junction
-		(at 228.6 30.48)
+		(at 180.34 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "36ec2e47-5431-45c1-83b2-bde8197b328a")
 	)
 	(junction
-		(at 215.9 30.48)
+		(at 167.64 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3915ed93-ed7c-4ab7-93ab-06f534562fb7")
@@ -2310,7 +2310,7 @@
 		(uuid "45b8dc03-8027-41c4-994a-5e673df78e24")
 	)
 	(junction
-		(at 203.2 38.1)
+		(at 154.94 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "49d124ba-b2e1-46a9-9d0a-623ae3910dde")
@@ -2358,19 +2358,19 @@
 		(uuid "91a1e3a3-3428-49c0-8173-8e1af8e9a4a7")
 	)
 	(junction
-		(at 215.9 38.1)
+		(at 167.64 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "94f4c29c-595f-4b5e-b694-93fed9df3f6a")
 	)
 	(junction
-		(at 203.2 30.48)
+		(at 154.94 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9684c76a-41c3-4ea2-84ef-a3417f98e235")
 	)
 	(junction
-		(at 190.5 30.48)
+		(at 142.24 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9ab1afb2-8126-444b-aad8-2566567692c7")
@@ -2388,7 +2388,7 @@
 		(uuid "a6adc603-35f5-45ae-977f-f427bf7ee546")
 	)
 	(junction
-		(at 177.8 30.48)
+		(at 129.54 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a790206c-7188-44f6-9f30-7d1bb9e0ee06")
@@ -2406,7 +2406,7 @@
 		(uuid "b0d3b13c-74b3-446b-b928-f3e3073c891e")
 	)
 	(junction
-		(at 177.8 38.1)
+		(at 129.54 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bb4ca80e-c0d4-47d4-a50e-cc96de197383")
@@ -2442,7 +2442,7 @@
 		(uuid "d29b4205-3e69-4ccf-92ba-7997204fcb2d")
 	)
 	(junction
-		(at 228.6 38.1)
+		(at 180.34 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e674749f-0803-4220-9c75-2268cded4ab3")
@@ -2525,7 +2525,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 38.1) (xy 228.6 38.1)
+			(xy 167.64 143.51) (xy 180.34 143.51)
 		)
 		(stroke
 			(width 0)
@@ -2595,7 +2595,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 30.48) (xy 228.6 30.48)
+			(xy 167.64 135.89) (xy 180.34 135.89)
 		)
 		(stroke
 			(width 0)
@@ -2625,7 +2625,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 30.48) (xy 215.9 30.48)
+			(xy 154.94 135.89) (xy 167.64 135.89)
 		)
 		(stroke
 			(width 0)
@@ -2695,7 +2695,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 30.48) (xy 190.5 30.48)
+			(xy 129.54 135.89) (xy 142.24 135.89)
 		)
 		(stroke
 			(width 0)
@@ -2735,7 +2735,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 38.1) (xy 203.2 38.1)
+			(xy 142.24 143.51) (xy 154.94 143.51)
 		)
 		(stroke
 			(width 0)
@@ -2745,7 +2745,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 30.48) (xy 203.2 30.48)
+			(xy 142.24 135.89) (xy 154.94 135.89)
 		)
 		(stroke
 			(width 0)
@@ -2775,7 +2775,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 30.48) (xy 177.8 30.48)
+			(xy 116.84 135.89) (xy 129.54 135.89)
 		)
 		(stroke
 			(width 0)
@@ -2795,7 +2795,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 38.1) (xy 177.8 38.1)
+			(xy 116.84 143.51) (xy 129.54 143.51)
 		)
 		(stroke
 			(width 0)
@@ -2845,7 +2845,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 38.1) (xy 241.3 38.1)
+			(xy 180.34 143.51) (xy 193.04 143.51)
 		)
 		(stroke
 			(width 0)
@@ -2865,7 +2865,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 38.1) (xy 190.5 38.1)
+			(xy 129.54 143.51) (xy 142.24 143.51)
 		)
 		(stroke
 			(width 0)
@@ -2975,7 +2975,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 30.48) (xy 241.3 30.48)
+			(xy 180.34 135.89) (xy 193.04 135.89)
 		)
 		(stroke
 			(width 0)
@@ -3085,7 +3085,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 38.1) (xy 215.9 38.1)
+			(xy 154.94 143.51) (xy 167.64 143.51)
 		)
 		(stroke
 			(width 0)
@@ -3167,7 +3167,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 228.6 34.29 0)
+		(at 180.34 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3178,7 +3178,7 @@
 		(fields_autoplaced yes)
 		(uuid "00b7f6dc-7828-486d-bada-f47fcbde1ae2")
 		(property "Reference" "C13"
-			(at 232.41 33.0199 0)
+			(at 184.15 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3189,7 +3189,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 232.41 35.5599 0)
+			(at 184.15 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3200,7 +3200,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 229.5652 38.1 0)
+			(at 181.3052 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3211,7 +3211,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 228.6 34.29 0)
+			(at 180.34 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3222,7 +3222,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 228.6 34.29 0)
+			(at 180.34 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3233,7 +3233,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 228.6 34.29 0)
+			(at 180.34 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3244,7 +3244,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 228.6 34.29 0)
+			(at 180.34 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4108,7 +4108,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 203.2 38.1 0)
+		(at 154.94 143.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4119,7 +4119,7 @@
 		(fields_autoplaced yes)
 		(uuid "23f5f6a9-f9b7-4fda-89e1-bc4bcc680de1")
 		(property "Reference" "#PWR064"
-			(at 203.2 44.45 0)
+			(at 154.94 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4130,7 +4130,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 203.2 43.18 0)
+			(at 154.94 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4140,7 +4140,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.2 38.1 0)
+			(at 154.94 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4151,7 +4151,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 38.1 0)
+			(at 154.94 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4162,7 +4162,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 203.2 38.1 0)
+			(at 154.94 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4288,7 +4288,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 241.3 34.29 0)
+		(at 193.04 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4299,7 +4299,7 @@
 		(fields_autoplaced yes)
 		(uuid "37cc9e25-3552-4bc9-9e22-28ab94524f8f")
 		(property "Reference" "C14"
-			(at 245.11 33.0199 0)
+			(at 196.85 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4310,7 +4310,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 245.11 35.5599 0)
+			(at 196.85 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4321,7 +4321,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 242.2652 38.1 0)
+			(at 194.0052 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4332,7 +4332,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 34.29 0)
+			(at 193.04 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4343,7 +4343,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 241.3 34.29 0)
+			(at 193.04 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4354,7 +4354,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 241.3 34.29 0)
+			(at 193.04 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4365,7 +4365,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 241.3 34.29 0)
+			(at 193.04 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5159,7 +5159,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 177.8 34.29 0)
+		(at 129.54 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5170,7 +5170,7 @@
 		(fields_autoplaced yes)
 		(uuid "7e6d9ed2-4b07-4779-8d6e-fd9085f7a812")
 		(property "Reference" "C8"
-			(at 181.61 33.0199 0)
+			(at 133.35 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5181,7 +5181,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 181.61 35.5599 0)
+			(at 133.35 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5192,7 +5192,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 178.7652 38.1 0)
+			(at 130.5052 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5203,7 +5203,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 34.29 0)
+			(at 129.54 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5214,7 +5214,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 177.8 34.29 0)
+			(at 129.54 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5225,7 +5225,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 177.8 34.29 0)
+			(at 129.54 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5236,7 +5236,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 177.8 34.29 0)
+			(at 129.54 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5341,7 +5341,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 215.9 34.29 0)
+		(at 167.64 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5352,7 +5352,7 @@
 		(fields_autoplaced yes)
 		(uuid "81b14893-8cd2-45d4-9dcb-5e186bbf98ea")
 		(property "Reference" "C11"
-			(at 219.71 33.0199 0)
+			(at 171.45 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5363,7 +5363,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 219.71 35.5599 0)
+			(at 171.45 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5374,7 +5374,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 216.8652 38.1 0)
+			(at 168.6052 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5385,7 +5385,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 34.29 0)
+			(at 167.64 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5396,7 +5396,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 215.9 34.29 0)
+			(at 167.64 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5407,7 +5407,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 215.9 34.29 0)
+			(at 167.64 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5418,7 +5418,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 215.9 34.29 0)
+			(at 167.64 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5549,7 +5549,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 203.2 30.48 0)
+		(at 154.94 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5560,7 +5560,7 @@
 		(fields_autoplaced yes)
 		(uuid "98a7f3aa-9a37-4683-86b3-760cde20bfb9")
 		(property "Reference" "#PWR063"
-			(at 203.2 34.29 0)
+			(at 154.94 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5571,7 +5571,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 203.2 25.4 0)
+			(at 154.94 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5581,7 +5581,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.2 30.48 0)
+			(at 154.94 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5592,7 +5592,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 30.48 0)
+			(at 154.94 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5603,7 +5603,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 203.2 30.48 0)
+			(at 154.94 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6451,7 +6451,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 203.2 34.29 0)
+		(at 154.94 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6462,7 +6462,7 @@
 		(fields_autoplaced yes)
 		(uuid "e891d873-1319-43c6-8998-48d45f9d8c02")
 		(property "Reference" "C10"
-			(at 207.01 33.0199 0)
+			(at 158.75 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6473,7 +6473,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 207.01 35.5599 0)
+			(at 158.75 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6484,7 +6484,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 204.1652 38.1 0)
+			(at 155.9052 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6495,7 +6495,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 34.29 0)
+			(at 154.94 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6506,7 +6506,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 203.2 34.29 0)
+			(at 154.94 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6517,7 +6517,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 203.2 34.29 0)
+			(at 154.94 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6528,7 +6528,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 203.2 34.29 0)
+			(at 154.94 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6555,7 +6555,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 190.5 34.29 0)
+		(at 142.24 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6566,7 +6566,7 @@
 		(fields_autoplaced yes)
 		(uuid "ef9fda2f-31eb-4d94-b7c9-802dac2689d9")
 		(property "Reference" "C9"
-			(at 194.31 33.0199 0)
+			(at 146.05 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6577,7 +6577,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 194.31 35.5599 0)
+			(at 146.05 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6588,7 +6588,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 191.4652 38.1 0)
+			(at 143.2052 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6599,7 +6599,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 34.29 0)
+			(at 142.24 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6610,7 +6610,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 190.5 34.29 0)
+			(at 142.24 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6621,7 +6621,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 190.5 34.29 0)
+			(at 142.24 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6632,7 +6632,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 190.5 34.29 0)
+			(at 142.24 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6659,7 +6659,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 165.1 34.29 0)
+		(at 116.84 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6670,7 +6670,7 @@
 		(fields_autoplaced yes)
 		(uuid "f041aa30-1bc7-4dca-a3f5-90c11aadc563")
 		(property "Reference" "C12"
-			(at 168.91 33.0199 0)
+			(at 120.65 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6681,7 +6681,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 168.91 35.5599 0)
+			(at 120.65 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6692,7 +6692,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 166.0652 38.1 0)
+			(at 117.8052 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6703,7 +6703,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 34.29 0)
+			(at 116.84 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6714,7 +6714,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 165.1 34.29 0)
+			(at 116.84 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6725,7 +6725,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 165.1 34.29 0)
+			(at 116.84 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6736,7 +6736,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 165.1 34.29 0)
+			(at 116.84 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

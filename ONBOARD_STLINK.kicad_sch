@@ -2422,8 +2422,116 @@
 		(uuid "fb0aa3c9-0cef-4028-a38d-cf81bb4dadbd")
 	)
 	(no_connect
+		(at 127 78.74)
+		(uuid "0b5a97ab-adad-402c-a908-645ee987989a")
+	)
+	(no_connect
+		(at 162.56 76.2)
+		(uuid "145d1f65-d253-4bb4-bd36-591a32dc88c6")
+	)
+	(no_connect
+		(at 127 81.28)
+		(uuid "18083ccd-251e-48c5-9b8d-c369dc33ff74")
+	)
+	(no_connect
+		(at 127 116.84)
+		(uuid "24940bb3-cebe-4502-8c1f-d6a0b6b1f7d8")
+	)
+	(no_connect
+		(at 127 104.14)
+		(uuid "25538509-d355-4fc7-9a3a-50febdc95dd3")
+	)
+	(no_connect
+		(at 162.56 60.96)
+		(uuid "3121eeb8-eb3d-4d8c-b6ec-02dae70cc246")
+	)
+	(no_connect
+		(at 162.56 83.82)
+		(uuid "37c8eea5-739c-4929-a79f-07b7a7c9c685")
+	)
+	(no_connect
+		(at 127 124.46)
+		(uuid "3bb992c9-5655-42d2-b1ee-7044cd908f2f")
+	)
+	(no_connect
+		(at 127 114.3)
+		(uuid "4015d811-0144-492e-ae9a-6b2a71e8883b")
+	)
+	(no_connect
+		(at 162.56 96.52)
+		(uuid "43df00b4-e27d-4ad6-bfea-bd8c092d3b4d")
+	)
+	(no_connect
+		(at 162.56 71.12)
+		(uuid "46dda183-2a96-43af-985e-e28b76bf629b")
+	)
+	(no_connect
+		(at 127 111.76)
+		(uuid "4dd5261f-4446-4766-8e65-5c4d2cc4dc66")
+	)
+	(no_connect
+		(at 127 88.9)
+		(uuid "4fc26722-015b-4b75-a82d-1826bbed9cb2")
+	)
+	(no_connect
+		(at 127 101.6)
+		(uuid "5cd2cc25-135f-41ff-9b19-2c36be32bf5e")
+	)
+	(no_connect
 		(at 214.63 83.82)
 		(uuid "62022848-f33b-417e-9b86-0f4aee895e2d")
+	)
+	(no_connect
+		(at 127 86.36)
+		(uuid "6723440a-0bd0-4cae-ac2d-ce2395d2908d")
+	)
+	(no_connect
+		(at 127 76.2)
+		(uuid "7b3424f2-85b2-4e00-bf4c-6e9116c17abc")
+	)
+	(no_connect
+		(at 162.56 73.66)
+		(uuid "7dc91dd4-3989-4e73-8162-3ec329fb0ded")
+	)
+	(no_connect
+		(at 162.56 78.74)
+		(uuid "8f241776-1617-4de5-815e-2a3a0406504a")
+	)
+	(no_connect
+		(at 127 106.68)
+		(uuid "a1649404-dc09-4b37-8a9e-f2f01fbfb129")
+	)
+	(no_connect
+		(at 162.56 81.28)
+		(uuid "a6dbbe36-feaa-41d0-827b-58bb9587bb59")
+	)
+	(no_connect
+		(at 127 93.98)
+		(uuid "ad313de3-0d8a-4912-9e39-edb85075d020")
+	)
+	(no_connect
+		(at 127 91.44)
+		(uuid "b2429412-76c8-4bd9-a5c5-73a8d0f771a8")
+	)
+	(no_connect
+		(at 162.56 58.42)
+		(uuid "c6e368e0-9b3c-4fd4-81f3-f1a08b37d5b4")
+	)
+	(no_connect
+		(at 127 109.22)
+		(uuid "db0ade1b-3fd6-4a61-b70d-b4583c1e9455")
+	)
+	(no_connect
+		(at 127 96.52)
+		(uuid "e4a8b399-1ced-4364-a90e-955654edb2f8")
+	)
+	(no_connect
+		(at 162.56 68.58)
+		(uuid "efc5b5ce-b990-439e-bf2f-9fe1ccd2027d")
+	)
+	(no_connect
+		(at 127 99.06)
+		(uuid "faf38fa7-54cb-4741-9e51-274775b7413d")
 	)
 	(wire
 		(pts
@@ -3085,30 +3193,6 @@
 			)
 		)
 	)
-	(global_label "NRST_TARGET"
-		(shape input)
-		(at 162.56 76.2 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "fb2ed442-6efa-4d2b-b344-9ecad1c9e515")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 178.0032 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(symbol
 		(lib_id "Device:Crystal")
 		(at 113.03 77.47 0)
@@ -3284,107 +3368,6 @@
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/a6771282-78e3-46b8-9d27-12c0078dc10d"
 					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 166.37 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "06fd6981-bfde-4f2b-a989-67b0ef5b8eea")
-		(property "Reference" "TP3"
-			(at 168.91 104.6479 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 168.91 107.1879 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 171.45 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 171.45 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 166.37 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 166.37 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 166.37 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4def6fe2-ffa4-4954-81d3-a6469fce6b40")
-		)
-		(instances
-			(project "Robot_PCB_V2"
-				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/a6771282-78e3-46b8-9d27-12c0078dc10d"
-					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -5069,84 +5052,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 166.37 109.22 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "898ca44e-bee1-4181-be37-cd83545f8719")
-		(property "Reference" "#PWR050"
-			(at 166.37 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 166.37 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 166.37 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 166.37 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 166.37 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "de23b4e3-b536-44ee-bda3-8b8316344b6e")
-		)
-		(instances
-			(project "Robot_PCB_V2"
-				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/a6771282-78e3-46b8-9d27-12c0078dc10d"
-					(reference "#PWR050")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 109.22 81.28 0)
 		(unit 1)
@@ -6202,185 +6107,6 @@
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/a6771282-78e3-46b8-9d27-12c0078dc10d"
 					(reference "R24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 166.37 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e9f3700e-6183-4fa8-abab-9d03a7277845")
-		(property "Reference" "TP4"
-			(at 168.91 117.3479 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 168.91 119.8879 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 171.45 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 171.45 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 166.37 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 166.37 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 166.37 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8598acc0-dba2-4cc1-a2ae-692b125bddc7")
-		)
-		(instances
-			(project "Robot_PCB_V2"
-				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/a6771282-78e3-46b8-9d27-12c0078dc10d"
-					(reference "TP4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 166.37 121.92 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ed50fd36-ddd2-44cd-92c5-e1a6586d9619")
-		(property "Reference" "#PWR051"
-			(at 166.37 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 162.814 123.444 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 166.37 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 166.37 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 166.37 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3cc4aeac-1469-4010-afca-0045ecf67b73")
-		)
-		(instances
-			(project "Robot_PCB_V2"
-				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/a6771282-78e3-46b8-9d27-12c0078dc10d"
-					(reference "#PWR051")
 					(unit 1)
 				)
 			)
