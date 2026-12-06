@@ -1822,7 +1822,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "030574fd-d10a-4ce6-8289-6cc565dda68c")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0131"
 			(at 204.47 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -1883,7 +1883,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/906b5b50-5b9e-4f14-a163-48c2583da938"
-					(reference "#PWR?")
+					(reference "#PWR0131")
 					(unit 1)
 				)
 			)
@@ -1901,7 +1901,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b4e080c-09a1-4197-b7ee-17afb111ce28")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0133"
 			(at 213.36 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -1962,7 +1962,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/906b5b50-5b9e-4f14-a163-48c2583da938"
-					(reference "#PWR?")
+					(reference "#PWR0133")
 					(unit 1)
 				)
 			)
@@ -2368,7 +2368,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "49738e2e-cd3c-4129-83db-aeb1ce0060e1")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0132"
 			(at 207.01 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2428,7 +2428,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/906b5b50-5b9e-4f14-a163-48c2583da938"
-					(reference "#PWR?")
+					(reference "#PWR0132")
 					(unit 1)
 				)
 			)
@@ -2652,7 +2652,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bb2a2030-b083-4710-a7b2-a8f79210abdb")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0129"
 			(at 181.61 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -2713,7 +2713,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/906b5b50-5b9e-4f14-a163-48c2583da938"
-					(reference "#PWR?")
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)
@@ -2730,7 +2730,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cbc92fd0-c651-4079-9e16-9f91cb8e615a")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0130"
 			(at 191.77 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -2791,7 +2791,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/906b5b50-5b9e-4f14-a163-48c2583da938"
-					(reference "#PWR?")
+					(reference "#PWR0130")
 					(unit 1)
 				)
 			)

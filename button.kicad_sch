@@ -623,7 +623,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47945631-f48d-4e0a-ad53-6b455e48f02c")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0158"
 			(at 127 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -684,7 +684,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/2321f543-6943-4cd8-b906-1798673fb0b1"
-					(reference "#PWR?")
+					(reference "#PWR0158")
 					(unit 1)
 				)
 			)
