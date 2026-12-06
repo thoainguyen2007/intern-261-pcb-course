@@ -2025,7 +2025,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "07fae973-b920-4a6b-92fe-698841e8b236")
-		(property "Reference" "J17"
+		(property "Reference" "J12"
 			(at 218.44 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2114,7 +2114,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "J17")
+					(reference "J12")
 					(unit 1)
 				)
 			)
@@ -2132,7 +2132,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "13a238fd-dae5-4903-abdc-e2a7df894105")
-		(property "Reference" "#PWR0103"
+		(property "Reference" "#PWR?"
 			(at 167.64 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -2192,7 +2192,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "#PWR0103")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -2485,7 +2485,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "29767dd2-4dc7-47fc-87e3-0f4a4d682421")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR?"
 			(at 81.28 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -2545,7 +2545,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "#PWR066")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -2563,7 +2563,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42006571-3bbf-48f4-a824-4e8d983bcfe4")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR?"
 			(at 115.57 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -2623,7 +2623,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "#PWR073")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -2641,7 +2641,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42aa6b5a-fb2d-4c33-a247-8998fc72f0b5")
-		(property "Reference" "C61"
+		(property "Reference" "C68"
 			(at 125.73 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2725,7 +2725,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "C61")
+					(reference "C68")
 					(unit 1)
 				)
 			)
@@ -2743,7 +2743,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "534203ae-6356-4c10-a131-572b7e39b0c8")
-		(property "Reference" "#PWR0100"
+		(property "Reference" "#PWR?"
 			(at 137.16 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2803,7 +2803,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "#PWR0100")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -2821,7 +2821,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "646c365b-986e-4af6-89a3-5aca9c7b76cd")
-		(property "Reference" "R48"
+		(property "Reference" "R80"
 			(at 139.7 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2907,7 +2907,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "R48")
+					(reference "R80")
 					(unit 1)
 				)
 			)
@@ -2925,7 +2925,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6f15960c-9d20-4174-8646-3753927397dd")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR?"
 			(at 135.89 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2986,7 +2986,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "#PWR0102")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -3004,7 +3004,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "708f1d3e-97ec-4821-9a60-0b3fbeb8743f")
-		(property "Reference" "C64"
+		(property "Reference" "C69"
 			(at 163.83 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3088,7 +3088,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "C64")
+					(reference "C69")
 					(unit 1)
 				)
 			)
@@ -3106,7 +3106,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f1f7148-c830-49fb-a586-84bc1d906598")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR?"
 			(at 73.66 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3166,7 +3166,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "#PWR065")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -3184,7 +3184,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8383ec10-ac6b-4460-b453-1878196b4edf")
-		(property "Reference" "R50"
+		(property "Reference" "R81"
 			(at 182.88 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3270,7 +3270,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "R50")
+					(reference "R81")
 					(unit 1)
 				)
 			)
@@ -3288,7 +3288,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "85dfc583-96e3-4a30-9740-10b96fd0edb4")
-		(property "Reference" "R49"
+		(property "Reference" "R79"
 			(at 85.09 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3374,7 +3374,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "R49")
+					(reference "R79")
 					(unit 1)
 				)
 			)
@@ -3392,7 +3392,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "86dca0ba-24b6-48ce-9dfd-0c928e5cf826")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR?"
 			(at 82.55 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -3452,7 +3452,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "#PWR0101")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -3469,7 +3469,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fad6f3a-da0d-4252-a1fc-c42316983224")
-		(property "Reference" "C62"
+		(property "Reference" "C66"
 			(at 67.056 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3555,7 +3555,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "C62")
+					(reference "C66")
 					(unit 1)
 				)
 			)
@@ -3573,7 +3573,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a7a4e3e4-bda5-4f13-8d47-8069c6776710")
-		(property "Reference" "#PWR0107"
+		(property "Reference" "#PWR?"
 			(at 204.47 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -3634,7 +3634,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "#PWR0107")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -3652,7 +3652,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bb82b147-147d-4ef4-bca2-5eb18f3fbcbd")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR?"
 			(at 151.13 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3713,7 +3713,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "#PWR0105")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -3833,7 +3833,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cb91a25b-3d87-43cf-82f6-e8286ef8baed")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR?"
 			(at 115.57 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3893,7 +3893,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "#PWR089")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -3911,7 +3911,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d8da5817-81f4-4633-bbd0-c9b54b4dd182")
-		(property "Reference" "C63"
+		(property "Reference" "C67"
 			(at 85.09 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3997,7 +3997,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "C63")
+					(reference "C67")
 					(unit 1)
 				)
 			)
@@ -4015,7 +4015,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df28d6c2-9363-46ff-93bd-81738c028780")
-		(property "Reference" "#PWR0106"
+		(property "Reference" "#PWR?"
 			(at 153.67 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4076,7 +4076,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "#PWR0106")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -4094,7 +4094,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8b644f2-c030-4794-9aa2-c15b57667f58")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR?"
 			(at 167.64 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4154,7 +4154,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/6c14aa7f-3cfb-4f5c-968f-f8e2b88303a3"
-					(reference "#PWR0104")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)

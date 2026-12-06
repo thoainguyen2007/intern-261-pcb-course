@@ -2238,12 +2238,6 @@
 		)
 	)
 	(junction
-		(at 142.24 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "09678775-5647-4c7e-a58f-d911cc381d33")
-	)
-	(junction
 		(at 153.67 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2274,18 +2268,6 @@
 		(uuid "33d69005-9da1-4351-9ff6-b9500986f54b")
 	)
 	(junction
-		(at 180.34 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "36ec2e47-5431-45c1-83b2-bde8197b328a")
-	)
-	(junction
-		(at 167.64 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3915ed93-ed7c-4ab7-93ab-06f534562fb7")
-	)
-	(junction
 		(at 96.52 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2308,12 +2290,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "45b8dc03-8027-41c4-994a-5e673df78e24")
-	)
-	(junction
-		(at 154.94 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "49d124ba-b2e1-46a9-9d0a-623ae3910dde")
 	)
 	(junction
 		(at 44.45 105.41)
@@ -2358,24 +2334,6 @@
 		(uuid "91a1e3a3-3428-49c0-8173-8e1af8e9a4a7")
 	)
 	(junction
-		(at 167.64 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "94f4c29c-595f-4b5e-b694-93fed9df3f6a")
-	)
-	(junction
-		(at 154.94 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9684c76a-41c3-4ea2-84ef-a3417f98e235")
-	)
-	(junction
-		(at 142.24 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9ab1afb2-8126-444b-aad8-2566567692c7")
-	)
-	(junction
 		(at 153.67 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2388,12 +2346,6 @@
 		(uuid "a6adc603-35f5-45ae-977f-f427bf7ee546")
 	)
 	(junction
-		(at 129.54 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a790206c-7188-44f6-9f30-7d1bb9e0ee06")
-	)
-	(junction
 		(at 58.42 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2404,12 +2356,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0d3b13c-74b3-446b-b928-f3e3073c891e")
-	)
-	(junction
-		(at 129.54 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb4ca80e-c0d4-47d4-a50e-cc96de197383")
 	)
 	(junction
 		(at 62.23 158.75)
@@ -2440,12 +2386,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d29b4205-3e69-4ccf-92ba-7997204fcb2d")
-	)
-	(junction
-		(at 180.34 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e674749f-0803-4220-9c75-2268cded4ab3")
 	)
 	(junction
 		(at 52.07 77.47)
@@ -2525,16 +2465,6 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 143.51) (xy 180.34 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e312983-8a8e-4da9-9e4a-2d36dece45d6")
-	)
-	(wire
-		(pts
 			(xy 58.42 105.41) (xy 76.2 105.41)
 		)
 		(stroke
@@ -2595,16 +2525,6 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 135.89) (xy 180.34 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a7bc502-c1aa-4b11-a9a5-5b741a69a105")
-	)
-	(wire
-		(pts
 			(xy 87.63 105.41) (xy 96.52 105.41)
 		)
 		(stroke
@@ -2622,16 +2542,6 @@
 			(type default)
 		)
 		(uuid "3c53ff4c-36cc-4a1a-9dfc-63a984a4e506")
-	)
-	(wire
-		(pts
-			(xy 154.94 135.89) (xy 167.64 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d4ff303-0893-4b25-847a-813066a0798e")
 	)
 	(wire
 		(pts
@@ -2695,16 +2605,6 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 135.89) (xy 142.24 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50423f9e-d194-40b8-9017-b8402d86e2e7")
-	)
-	(wire
-		(pts
 			(xy 107.95 110.49) (xy 100.33 110.49)
 		)
 		(stroke
@@ -2735,26 +2635,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 143.51) (xy 154.94 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62d44a1f-6e5a-499c-abdb-3e18a439facf")
-	)
-	(wire
-		(pts
-			(xy 142.24 135.89) (xy 154.94 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69368592-f696-4dfd-996b-07740d069116")
-	)
-	(wire
-		(pts
 			(xy 106.68 158.75) (xy 102.87 158.75)
 		)
 		(stroke
@@ -2775,16 +2655,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 135.89) (xy 129.54 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8802119e-24e6-4770-9cf6-b2ed72ea37c2")
-	)
-	(wire
-		(pts
 			(xy 115.57 173.99) (xy 106.68 173.99)
 		)
 		(stroke
@@ -2792,16 +2662,6 @@
 			(type default)
 		)
 		(uuid "8dba4a91-5bbc-479d-a45c-19df10b1f499")
-	)
-	(wire
-		(pts
-			(xy 116.84 143.51) (xy 129.54 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8edc8ced-b36c-4afe-9189-2113e26cbae1")
 	)
 	(wire
 		(pts
@@ -2845,16 +2705,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 143.51) (xy 193.04 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f779d0b-8b21-456e-8098-3efd3d2b02c7")
-	)
-	(wire
-		(pts
 			(xy 76.2 158.75) (xy 76.2 161.29)
 		)
 		(stroke
@@ -2862,16 +2712,6 @@
 			(type default)
 		)
 		(uuid "a08b5195-b8a2-4538-95f0-11e17ac5188c")
-	)
-	(wire
-		(pts
-			(xy 129.54 143.51) (xy 142.24 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a31947d2-8ebe-4536-887c-c8b5bd2dee4e")
 	)
 	(wire
 		(pts
@@ -2975,16 +2815,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 135.89) (xy 193.04 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c459ee66-aa21-4468-8b5d-a310aced5059")
-	)
-	(wire
-		(pts
 			(xy 135.89 110.49) (xy 133.35 110.49)
 		)
 		(stroke
@@ -3083,16 +2913,6 @@
 		)
 		(uuid "f8826640-69d6-4c08-a130-a4621e9ca5b0")
 	)
-	(wire
-		(pts
-			(xy 154.94 143.51) (xy 167.64 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff67045e-9608-49ab-833b-d773d782ac47")
-	)
 	(global_label "USB_5V"
 		(shape input)
 		(at 49.53 149.86 90)
@@ -3167,110 +2987,6 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 180.34 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "00b7f6dc-7828-486d-bada-f47fcbde1ae2")
-		(property "Reference" "C13"
-			(at 184.15 138.4299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 184.15 140.9699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 181.3052 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 180.34 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 180.34 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 180.34 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 180.34 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e5b390b7-8816-4c77-9648-e3967664136c")
-		)
-		(pin "2"
-			(uuid "dade7275-cac2-4236-b13e-73bdae4e4216")
-		)
-		(instances
-			(project "Robot_PCB_V2"
-				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "C13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
 		(at 62.23 77.47 90)
 		(unit 1)
 		(body_style 1)
@@ -3281,7 +2997,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "021da2fe-5886-47e0-8e7f-7b909bb6a00d")
-		(property "Reference" "C37"
+		(property "Reference" "C16"
 			(at 62.23 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3365,7 +3081,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "C37")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -3383,7 +3099,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "049f9e77-8670-4333-a062-cec6f8caaa14")
-		(property "Reference" "C4"
+		(property "Reference" "C20"
 			(at 110.49 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3469,7 +3185,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "C4")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -3487,7 +3203,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0df35db7-0b38-40b6-948c-afe0f784efe2")
-		(property "Reference" "U3"
+		(property "Reference" "U4"
 			(at 120.65 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3582,7 +3298,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "U3")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -3600,7 +3316,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "116d4fb0-bf3f-44ac-a725-14cdb79501e2")
-		(property "Reference" "D3"
+		(property "Reference" "D4"
 			(at 78.74 107.9499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3686,7 +3402,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "D3")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -3704,7 +3420,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "173e18d0-d4b2-4cc5-87f2-8674419eac00")
-		(property "Reference" "R1"
+		(property "Reference" "R14"
 			(at 130.81 161.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3790,7 +3506,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "R1")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -3808,7 +3524,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "19b45c3e-cf1e-4872-8765-ccff3c927480")
-		(property "Reference" "J4"
+		(property "Reference" "J2"
 			(at 29.21 102.362 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3892,7 +3608,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "J4")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -3910,7 +3626,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "21388267-dc55-4cba-b3f4-d15694573c25")
-		(property "Reference" "C17"
+		(property "Reference" "C23"
 			(at 179.07 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3996,7 +3712,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "C17")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -4014,7 +3730,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2385d7bd-d2ed-4ffd-876d-aae03fd6b5a7")
-		(property "Reference" "C3"
+		(property "Reference" "C18"
 			(at 80.01 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4100,85 +3816,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 154.94 143.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "23f5f6a9-f9b7-4fda-89e1-bc4bcc680de1")
-		(property "Reference" "#PWR064"
-			(at 154.94 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 154.94 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 154.94 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 154.94 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cb379ddb-8c04-47dd-aa18-27aca76b6ccb")
-		)
-		(instances
-			(project "Robot_PCB_V2"
-				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "#PWR064")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -4287,110 +3925,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 193.04 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "37cc9e25-3552-4bc9-9e22-28ab94524f8f")
-		(property "Reference" "C14"
-			(at 196.85 138.4299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 196.85 140.9699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 194.0052 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 193.04 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 193.04 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 193.04 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d87c5de3-6ddb-4c3b-a32b-5487e3fc4bb9")
-		)
-		(pin "2"
-			(uuid "20a51682-6fe0-4d9a-82fb-86e57d76864f")
-		)
-		(instances
-			(project "Robot_PCB_V2"
-				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Regulator_Linear:AMS1117-3.3")
 		(at 95.25 158.75 0)
 		(unit 1)
@@ -4401,7 +3935,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39b1348c-9575-41e4-9a9c-df6fd7b9fe85")
-		(property "Reference" "U1"
+		(property "Reference" "U3"
 			(at 95.25 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4488,7 +4022,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "U1")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -4506,7 +4040,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44b9632f-45ab-4d5a-ac36-701fabb59c1c")
-		(property "Reference" "C1"
+		(property "Reference" "C17"
 			(at 66.04 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4593,7 +4127,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "C1")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -4611,7 +4145,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ba09d3d-b1bd-46e3-892e-822ded4c2401")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR?"
 			(at 72.39 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -4672,7 +4206,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "#PWR058")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -4690,7 +4224,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5233f642-01a2-4752-88c5-e2feb6cd4589")
-		(property "Reference" "#PWR0173"
+		(property "Reference" "#PWR?"
 			(at 133.35 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4750,7 +4284,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "#PWR0173")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -4768,7 +4302,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "64ef8156-05d2-47d5-ab75-4f990963fa96")
-		(property "Reference" "D5"
+		(property "Reference" "D6"
 			(at 135.89 112.7124 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4854,7 +4388,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "D5")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -4872,7 +4406,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "692bbe24-cc2f-47e0-bca8-576f7e7568cf")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR?"
 			(at 106.68 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -4932,7 +4466,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "#PWR03")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -4950,7 +4484,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b38725e-48d0-420b-beff-8c5743917fc7")
-		(property "Reference" "D1"
+		(property "Reference" "D5"
 			(at 132.08 170.4974 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5047,7 +4581,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "D1")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -5065,7 +4599,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "79ed0346-bb33-43ee-b12b-27d0b9dda643")
-		(property "Reference" "C16"
+		(property "Reference" "C19"
 			(at 91.44 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5151,111 +4685,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "C16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 129.54 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7e6d9ed2-4b07-4779-8d6e-fd9085f7a812")
-		(property "Reference" "C8"
-			(at 133.35 138.4299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 133.35 140.9699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 130.5052 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 129.54 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 129.54 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 129.54 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e8686190-c561-45ba-8c0b-057c00366e96")
-		)
-		(pin "2"
-			(uuid "fd3f343f-2a9d-4099-a66a-79fcb26d6ad0")
-		)
-		(instances
-			(project "Robot_PCB_V2"
-				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "C8")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -5273,7 +4703,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f458431-f58b-489e-81b2-6cfcc9453c5a")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR?"
 			(at 95.25 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -5333,111 +4763,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 167.64 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "81b14893-8cd2-45d4-9dcb-5e186bbf98ea")
-		(property "Reference" "C11"
-			(at 171.45 138.4299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 171.45 140.9699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 168.6052 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 167.64 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 167.64 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 167.64 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "40fa240b-dae5-498f-8efd-8b8a8aca48b3")
-		)
-		(pin "2"
-			(uuid "a8360a43-e8ac-4201-9fa1-da940b2b1d6b")
-		)
-		(instances
-			(project "Robot_PCB_V2"
-				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "C11")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -5455,7 +4781,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "93504276-360c-4f50-9ef8-e784ad540c66")
-		(property "Reference" "C2"
+		(property "Reference" "C21"
 			(at 119.38 165.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5541,85 +4867,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 154.94 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "98a7f3aa-9a37-4683-86b3-760cde20bfb9")
-		(property "Reference" "#PWR063"
-			(at 154.94 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 154.94 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 154.94 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 154.94 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "77375f8f-b686-4dfe-891e-036cf645d0e4")
-		)
-		(instances
-			(project "Robot_PCB_V2"
-				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "#PWR063")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -5637,7 +4885,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9fdb7454-e486-4f49-9f9d-55207dbf9062")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR?"
 			(at 30.48 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -5697,7 +4945,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "#PWR02")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -5715,7 +4963,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa88de91-2fa0-478d-a78d-9bffb7992956")
-		(property "Reference" "R36"
+		(property "Reference" "R13"
 			(at 62.23 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5799,7 +5047,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "R36")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -5817,7 +5065,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b5ea31c9-f0c3-42ac-8644-b6758ae73631")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR?"
 			(at 87.63 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -5877,7 +5125,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "#PWR060")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -5895,7 +5143,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bcfd8cb7-5a48-4345-8c6a-a01b69d91206")
-		(property "Reference" "D6"
+		(property "Reference" "D1"
 			(at 39.6875 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5979,7 +5227,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "D6")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -5997,7 +5245,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc2e3e2a-4fab-41bd-96f1-92d1edc712fc")
-		(property "Reference" "R35"
+		(property "Reference" "R12"
 			(at 48.26 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6081,7 +5329,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "R35")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -6099,7 +5347,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ce41b413-f276-4aa7-aae6-9262d9f84711")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR?"
 			(at 72.39 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6160,7 +5408,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "#PWR057")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -6281,7 +5529,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc17db81-0ad5-4df1-9504-3c81d7aca12b")
-		(property "Reference" "L2"
+		(property "Reference" "L1"
 			(at 139.7 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6365,7 +5613,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "L2")
+					(reference "L1")
 					(unit 1)
 				)
 			)
@@ -6383,7 +5631,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e2bb0c1a-5da2-4ef4-a254-770713396599")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR?"
 			(at 175.26 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6443,319 +5691,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "#PWR059")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 154.94 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e891d873-1319-43c6-8998-48d45f9d8c02")
-		(property "Reference" "C10"
-			(at 158.75 138.4299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 158.75 140.9699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 155.9052 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 154.94 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 154.94 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 154.94 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5891c32c-04dc-421d-9d55-5d858e507bf1")
-		)
-		(pin "2"
-			(uuid "1d7335c3-ae37-487e-a6e5-3b74234fea1c")
-		)
-		(instances
-			(project "Robot_PCB_V2"
-				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "C10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 142.24 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ef9fda2f-31eb-4d94-b7c9-802dac2689d9")
-		(property "Reference" "C9"
-			(at 146.05 138.4299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 146.05 140.9699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 143.2052 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 142.24 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 142.24 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 142.24 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 142.24 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "57d35e3e-5356-4c92-973a-bb165f1601a7")
-		)
-		(pin "2"
-			(uuid "fc14020e-7857-4e2f-87eb-b9ccc0bcde00")
-		)
-		(instances
-			(project "Robot_PCB_V2"
-				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "C9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 116.84 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f041aa30-1bc7-4dca-a3f5-90c11aadc563")
-		(property "Reference" "C12"
-			(at 120.65 138.4299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 120.65 140.9699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 117.8052 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 116.84 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 116.84 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 116.84 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 116.84 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3942552d-87b7-45b0-b25c-3d54c586f4bb")
-		)
-		(pin "2"
-			(uuid "11066bec-dc31-4594-9276-b817ca9db442")
-		)
-		(instances
-			(project "Robot_PCB_V2"
-				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "C12")
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -6773,7 +5709,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f278ce56-0ec9-4ef3-a852-0283edb5fd18")
-		(property "Reference" "C73"
+		(property "Reference" "C22"
 			(at 157.48 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6859,7 +5795,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "C73")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -6877,7 +5813,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa8bd9f0-bbdb-4f1b-9e17-4d72b0777702")
-		(property "Reference" "D4"
+		(property "Reference" "D3"
 			(at 51.1175 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6961,7 +5897,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "D4")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -6978,7 +5914,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fcaa4f76-1039-4e96-8296-9bcd09c9f62d")
-		(property "Reference" "D7"
+		(property "Reference" "D2"
 			(at 52.07 153.9874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7064,7 +6000,7 @@
 		(instances
 			(project "Robot_PCB_V2"
 				(path "/4e2b663b-3126-4370-86e2-087f8a6c469c/1ca2baad-9125-4b59-a3b0-f51359ea1e3e"
-					(reference "D7")
+					(reference "D2")
 					(unit 1)
 				)
 			)
